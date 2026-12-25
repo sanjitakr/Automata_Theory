@@ -1,4 +1,11 @@
-# Question 1
+# Question 1:  
+
+### Design and implement a program that accepts a regular expression and a block of text as input, and outputs all the words in the text that match the expression.
+
+- Stage 1: Parse the regular expression.
+- Stage 2: Regex → NFA, using Thompson’s construction.
+- Stage 3: NFA → DFA, using the subset construction. Then simulate the input text against this DFA to determine, word by word, whether it is accepted.
+
 
 I have first taken in the regex input from the user. I have decomposed the constructs which were syntactic sugar and ensured that basic Syntax errors don't exist in the main input such as empty parenthesis, invalid operator usage etc.. These decomposed tokens have been combined together to form a new processed list. This is then converted to postfix using the stack approach.
 
@@ -14,6 +21,15 @@ In my code [a-\]] works without errors and considers ] to be the end value. I ha
 
 
 # Question 2
+### Build a compiler for a simple robot-control programming language. 
+The language supports the following token types:
+- Identifiers
+- Keywords
+- Integers
+- Floating-point numbers
+- Symbols
+
+The solution is built on a given boiler plate.
 
 For problem 2 I have defined functions within the checkGrammar problem function exactly according to the specified grammar. I then just called those functions according to the grammar in the same specified order. 
 
